@@ -1,0 +1,238 @@
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Montserrat", Arial, sans-serif}
+body{background:#ffffff;color:#1a1a1a;line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{max-width:1200px;margin:auto;padding:0 20px}
+
+/* NAVBAR */
+header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:999}
+.nav-wrapper{display:flex;align-items:center;justify-content:space-between;padding:15px 0}
+.logo{width:40px}
+.brand{font-size:26px;font-weight:700;color:#1f6b4a;margin-left:8px}
+.nav-menu a{margin-left:25px;font-size:14px;font-weight:600}
+
+/* HERO */
+.hero{position:relative;height:565px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:135%;object-fit:cover}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,0.45)}
+.hero-content{position:relative;z-index:5;text-align:center;top:50%;transform:translateY(-0%);color:#fff}
+.hero-content h1{font-size:48px;font-weight:800}
+.hero-content p{font-size:18px;margin:10px 0 18px}
+.btn{display:inline-block;background:#1f6b4a;color:#fff;padding:10px 22px;border-radius:6px;font-weight:600;font-size:14px}
+
+/* ABOUT SECTION */
+.about{padding:90px 0;position:relative}
+.about h2{font-size:36px;color:#1f6b4a;margin-bottom:18px}
+.about p{margin-bottom:12px;color:#333;max-width:760px}
+.about-img{position:absolute;right:0;top:80px;width:300px}
+
+/* KOMITMEN */
+/* .komitmen-section{background:#1f6b4a;color:#fff;text-align:center;padding:70px 20px}
+.komitmen-section h3{font-size:18px;margin-bottom:6px;color:#e6f5ee}
+.komitmen-section h2{font-size:32px;margin-bottom:28px}
+.komitmen-section .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1000px;margin:auto}
+.komitmen-section .card{background:rgba(255,255,255,0.1);padding:20px;border-radius:8px;min-height:150px}
+.komitmen-section .card h4{font-size:18px;margin-bottom:8px}
+.komitmen-section .card p{font-size:14px;color:#e0f2e8} */
+.komitmen-section {background-color: #2E6E3E;color: white;padding: 80px 0;font-family: Arial, sans-serif;position: relative;}
+.komitmen-container {width: 80%;margin: auto;text-align: center;}
+.subtitle {font-size: 20px;margin-bottom: 10px;font-weight: 500;}
+.title {font-size: 40px;font-weight: 800;margin-bottom: 50px;}
+.grid-komitmen {display: grid;grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));gap: 40px;}
+.item {background: transparent;border-radius: 20px;padding: 20px 30px;text-align: center;}
+.item-title {border: 2px solid white;display: inline-block;padding: 8px 35px;border-radius: 40px;font-size: 20px;margin-bottom: 20px;}
+.item p {font-size: 15px;line-height: 1.6;text-align: justify;}
+@media (max-width: 480px) {
+    .title {font-size: 28px;}
+    .item-title {font-size: 18px;padding: 6px 25px;}
+}
+
+/* SINGKONG */
+/* .singkong{text-align:center;padding:60px 0}
+.singkong h2{font-size:32px;color:#1f6b4a;margin-bottom:8px}
+.badges{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.badge{border:2px solid #1f6b4a;padding:25px 20px;border-radius:50%;width:120px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:#1f6b4a;font-weight:600} */
+.benefit-section {margin: 0;font-family: Arial, sans-serif;text-align: center;padding: 40px 20px;}
+.benefit-section h1 {font-size: 42px;font-weight: bold;color: #1f4d1f;margin-bottom: 10px;}
+.subtitle {font-size: 20px;color: #1f4d1f;margin-bottom: 40px;}
+.benefit-icons {display: flex;justify-content: center;gap: 50px;flex-wrap: wrap;}
+.icon-box img {width: 140px;max-width: 100%;}
+
+/* PRODUCT SECTION */
+/* .product{text-align:center;background:#1f6b4a;padding:60px 20px;color:#fff}
+.product h3{font-size:18px;margin-bottom:6px;color:#d7f2e8}
+.product h2{font-size:32px;margin-bottom:10px}
+.product p{margin-bottom:32px;font-size:14px;color:#e4f7f0}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:auto}
+.item{background:#fff;color:#1a1a1a;border-radius:10px;padding:20px;text-align:center}
+.item img{height:180px;object-fit:contain;margin-bottom:10px}
+.item p{margin-bottom:12px;font-weight:600}
+.item .btn{background:#1f6b4a;color:#fff;padding:8px 16px;border-radius:5px;font-size:13px} */
+
+/* GALLERY */
+/* .gallery{padding:30px 0;background:#fff}
+.gallery-row{display:flex;gap:12px;overflow-x:auto;padding:0 20px}
+.gallery-row img{height:120px;border-radius:6px;object-fit:cover} */
+.product-section {margin: 0;font-family: Arial, sans-serif;background: #f0f5ef;text-align: center;padding: 40px 20px;background: #2f6f36;background-image: url('img/bg-pattern.png');background-size: cover;color: white;}
+.subtitle {margin-top: 10px;font-size: 16px;}
+.title {font-size: 34px;margin: 10px 0;}
+.desc {font-size: 15px;margin-bottom: 40px;}
+.product-wrapper {display: flex;justify-content: center;gap: 25px;margin-bottom: 50px;flex-wrap: wrap;}
+.product-card {width: 200px;background: white;padding: 20px;border-radius: 10px;color: #333;border: 3px solid transparent;transition: 0.3s;}
+.product-card img {width: 100%;height: auto;}
+.product-card.active {border: 3px solid #ffb55a;}
+.product-card h4 {margin: 10px 0;font-weight: bold;}
+.product-card button {background: #1ca74e;padding: 10px 15px;width: 100%;color: white;border: none;border-radius: 6px;cursor: pointer;}
+
+/* ===== CAROUSEL GALERY ===== */
+
+/* .carousel {width: 100%;max-width: 1100px;margin: auto;position: relative;}
+.carousel-inner {display: flex;overflow: hidden;border-radius: 10px;}
+.carousel-inner img {width: 100%;flex-shrink: 0;display: none;}
+.carousel-inner img.active {display: block;}
+.carousel-dots {margin-top: 15px;text-align: center;}
+.dot {display: inline-block;width: 10px;height: 10px;background: #cfcfcf;border-radius: 50%;margin: 0 5px;cursor: pointer;}
+.dot.active {background: #4CAF50;} */
+
+/* Container utama */
+.gallery-container {margin: 0;padding: 0;background-color: #e0efdd;font-family: Arial, sans-serif;width: 100%;padding: 20px 0;display: flex;justify-content: center;}
+.gallery {display: flex;gap: 10px;align-items: center;}
+.gallery img {height: 150px;width: auto;border-radius: 5px;object-fit: cover;box-shadow: 0 4px 8px rgba(0,0,0,0.2);}
+
+
+
+/* FOOTER */
+footer{background:#fff;padding:50px 20px;border-top:1px solid #ddd;margin-top:40px}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+footer h1{font-size:42px;color:#1f6b4a;margin-bottom:10px}
+footer h4{font-size:16px;margin-bottom:10px;color:#1f6b4a}
+footer a,footer p{font-size:14px;color:#333;margin-bottom:6px;display:block}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .komitmen .grid{grid-template-columns:repeat(2,1fr)}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .about-img{position:static;margin-top:20px;display:block}
+}
+
+@media(max-width:600px){
+  .hero-content h1{font-size:32px}
+  .about h2{font-size:28px}
+  .komitmen .grid{grid-template-columns:1fr}
+  .product-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+
+
+#portfolio .portfolio-item {
+  max-width: 26rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+#portfolio .portfolio-item .portfolio-link {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+}
+#portfolio .portfolio-item .portfolio-link .portfolio-hover {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 200, 0, 0.9);
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity ease-in-out 0.25s;
+}
+#portfolio .portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content {
+  font-size: 1.25rem;
+  color: white;
+}
+#portfolio .portfolio-item .portfolio-link:hover .portfolio-hover {
+  opacity: 1;
+}
+#portfolio .portfolio-item .portfolio-caption {
+  padding: 1.5rem;
+  text-align: center;
+  background-color: #fff;
+}
+#portfolio .portfolio-item .portfolio-caption .portfolio-caption-heading {
+  font-size: 1.5rem;
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 700;
+  margin-bottom: 0;
+}
+#portfolio .portfolio-item .portfolio-caption .portfolio-caption-subheading {
+  font-style: italic;
+  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.portfolio-modal .modal-dialog {
+  margin: 1rem;
+  max-width: 100vw;
+}
+.portfolio-modal .modal-content {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  text-align: center;
+}
+.portfolio-modal .modal-content h2, .portfolio-modal .modal-content .h2 {
+  font-size: 3rem;
+  line-height: 3rem;
+}
+.portfolio-modal .modal-content p.item-intro {
+  font-style: italic;
+  margin-bottom: 2rem;
+  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.portfolio-modal .modal-content p {
+  margin-bottom: 2rem;
+}
+.portfolio-modal .modal-content ul.list-inline {
+  margin-bottom: 2rem;
+}
+.portfolio-modal .modal-content img {
+  margin-bottom: 2rem;
+}
+.portfolio-modal .close-modal {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  background-color: transparent;
+}
+.portfolio-modal .close-modal:hover {
+  opacity: 0.3;
+}
+
+.partners {
+    display: flex;
+    justify-content: end;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.partners img {
+    height: 45px;
+    opacity: 0.9;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .column {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 60px;
+    }
+}
